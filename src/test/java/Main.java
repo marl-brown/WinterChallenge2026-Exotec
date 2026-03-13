@@ -7,10 +7,12 @@ public class Main {
 
         // Set seed here (leave commented for random)
         // gameRunner.setSeed(-1566415677164768800L);
+        gameRunner.setSeed(2380756296015996292L);
 
         // Select agents here
-        gameRunner.addAgent("python3 config/Boss.py", "Player 1");
-        gameRunner.addAgent("python3 config/Boss.py", "Player 2");
+        // Run `cd bot && npm install && npm run build` before starting
+        gameRunner.addAgent("node -r ./bot/dist/polyfill.js ./bot/dist/bot2.js", "My Bot");
+        gameRunner.addAgent("python config/Boss.py", "Boss");
 
         gameRunner.start(8888);
     }

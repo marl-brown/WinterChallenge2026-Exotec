@@ -1,0 +1,13 @@
+{
+  "name": "snakebots-bot",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node --require ./dist/polyfill.js ./dist/bot2.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,170 @@
+14:57:07,681 INFO  [com.magusgeek.brutaltester.Main] Referee command line: java --add-opens java.base/java.lang=ALL-UNNAMED -Dleague.level=1 -jar winter-challenge-2025-snakebird-1.0-SNAPSHOT.jar
+14:57:07,681 INFO  [com.magusgeek.brutaltester.Main] Player 1 command line: node -r ../bot/dist/polyfill.js ../bot/dist/bot6.js
+14:57:07,681 INFO  [com.magusgeek.brutaltester.Main] Player 2 command line: node -r ../bot/dist/polyfill.js ../bot/dist/bot5.js
+14:57:07,682 INFO  [com.magusgeek.brutaltester.Main] Number of games to play: 25
+14:57:07,682 INFO  [com.magusgeek.brutaltester.Main] Number of threads to spawn: 5
+14:57:09,750 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game2. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:09,751 INFO  [com.magusgeek.brutaltester.GameThread] End of game 2	 100.00% 0.00%
+14:57:10,032 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game5. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:10,032 INFO  [com.magusgeek.brutaltester.GameThread] End of game 5	 100.00% 0.00%
+14:57:10,455 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game1. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:10,456 INFO  [com.magusgeek.brutaltester.GameThread] End of game 1	 66.67% 33.33%
+14:57:11,358 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game3. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:11,359 INFO  [com.magusgeek.brutaltester.GameThread] End of game 3	 75.00% 25.00%
+14:57:11,453 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game4. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:11,454 INFO  [com.magusgeek.brutaltester.GameThread] End of game 4	 80.00% 20.00%
+14:57:12,475 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game6. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:12,476 INFO  [com.magusgeek.brutaltester.GameThread] End of game 6	 66.67% 33.33%
+14:57:14,133 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game7. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:14,134 INFO  [com.magusgeek.brutaltester.GameThread] End of game 7	 71.43% 28.57%
+14:57:14,227 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game8. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:14,228 INFO  [com.magusgeek.brutaltester.GameThread] End of game 8	 75.00% 25.00%
+14:57:15,046 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game9. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:15,047 INFO  [com.magusgeek.brutaltester.GameThread] End of game 9	 66.67% 33.33%
+14:57:15,216 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game11. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:15,216 INFO  [com.magusgeek.brutaltester.GameThread] End of game 11	 70.00% 30.00%
+14:57:15,416 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game10. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:15,416 INFO  [com.magusgeek.brutaltester.GameThread] End of game 10	 72.73% 27.27%
+14:57:17,165 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game15. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:17,165 INFO  [com.magusgeek.brutaltester.GameThread] End of game 15	 66.67% 25.00%
+14:57:17,242 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game13. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:17,242 INFO  [com.magusgeek.brutaltester.GameThread] End of game 13	 69.23% 23.08%
+14:57:17,587 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game12. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:17,588 INFO  [com.magusgeek.brutaltester.GameThread] End of game 12	 71.43% 21.43%
+14:57:17,727 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game16. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:17,727 INFO  [com.magusgeek.brutaltester.GameThread] End of game 16	 73.33% 20.00%
+14:57:18,749 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game14. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:18,749 INFO  [com.magusgeek.brutaltester.GameThread] End of game 14	 68.75% 25.00%
+14:57:20,485 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game17. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:20,486 INFO  [com.magusgeek.brutaltester.GameThread] End of game 17	 70.59% 23.53%
+14:57:20,763 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game18. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:20,763 INFO  [com.magusgeek.brutaltester.GameThread] End of game 18	 72.22% 22.22%
+14:57:21,197 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game19. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:21,197 INFO  [com.magusgeek.brutaltester.GameThread] End of game 19	 73.68% 21.05%
+14:57:21,229 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game21. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:21,230 INFO  [com.magusgeek.brutaltester.GameThread] End of game 21	 75.00% 20.00%
+14:57:21,245 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game20. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:21,246 INFO  [com.magusgeek.brutaltester.GameThread] End of game 20	 76.19% 19.05%
+14:57:23,756 ERROR [com.magusgeek.brutaltester.GameThread] Negative score during game 23 p0:-1
+14:57:23,756 ERROR [com.magusgeek.brutaltester.GameThread] Negative score during game 23 p1:-1
+14:57:23,779 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game23. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:23,780 ERROR [com.magusgeek.brutaltester.GameThread] If you want to replay and see this game, use the following command line:
+14:57:23,780 ERROR [com.magusgeek.brutaltester.GameThread] java --add-opens java.base/java.lang=ALL-UNNAMED -Dleague.level=1 -jar winter-challenge-2025-snakebird-1.0-SNAPSHOT.jar -p1 node -r ../bot/dist/polyfill.js ../bot/dist/bot6.js -p2 node -r ../bot/dist/polyfill.js ../bot/dist/bot5.js -d seed=179101231 -s -d 
+seed=7563064576993410614
+
+
+14:57:23,780 INFO  [com.magusgeek.brutaltester.GameThread] End of game 23	 72.73% 18.18%
+14:57:23,857 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game24. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:23,857 INFO  [com.magusgeek.brutaltester.GameThread] End of game 24	 69.57% 21.74%
+14:57:23,934 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game22. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:23,934 INFO  [com.magusgeek.brutaltester.GameThread] End of game 22	 70.83% 20.83%
+14:57:24,745 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game26. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:24,745 INFO  [com.magusgeek.brutaltester.GameThread] End of game 26	 72.00% 20.00%
+14:57:24,886 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game25. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:24,886 INFO  [com.magusgeek.brutaltester.GameThread] End of game 25	 73.08% 19.23%
+14:57:26,374 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game27. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:26,374 INFO  [com.magusgeek.brutaltester.GameThread] End of game 27	 70.37% 22.22%
+14:57:27,409 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game29. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:27,410 INFO  [com.magusgeek.brutaltester.GameThread] End of game 29	 67.86% 25.00%
+14:57:27,593 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game28. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:27,594 INFO  [com.magusgeek.brutaltester.GameThread] End of game 28	 65.52% 27.59%
+14:57:27,935 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game31. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:27,935 INFO  [com.magusgeek.brutaltester.GameThread] End of game 31	 66.67% 26.67%
+14:57:28,355 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game30. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:28,355 INFO  [com.magusgeek.brutaltester.GameThread] End of game 30	 67.74% 25.81%
+14:57:29,086 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game32. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:29,087 INFO  [com.magusgeek.brutaltester.GameThread] End of game 32	 68.75% 25.00%
+14:57:30,179 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game33. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:30,179 INFO  [com.magusgeek.brutaltester.GameThread] End of game 33	 69.70% 24.24%
+14:57:30,458 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game35. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:30,459 INFO  [com.magusgeek.brutaltester.GameThread] End of game 35	 67.65% 26.47%
+14:57:30,675 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game37. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:30,675 INFO  [com.magusgeek.brutaltester.GameThread] End of game 37	 68.57% 25.71%
+14:57:31,417 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game34. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:31,417 INFO  [com.magusgeek.brutaltester.GameThread] End of game 34	 66.67% 25.00%
+14:57:32,176 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game36. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:32,177 INFO  [com.magusgeek.brutaltester.GameThread] End of game 36	 67.57% 24.32%
+14:57:32,843 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game40. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:32,844 INFO  [com.magusgeek.brutaltester.GameThread] End of game 40	 68.42% 23.68%
+14:57:33,342 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game41. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:33,342 INFO  [com.magusgeek.brutaltester.GameThread] End of game 41	 66.67% 25.64%
+14:57:33,685 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game38. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:33,685 INFO  [com.magusgeek.brutaltester.GameThread] End of game 38	 67.50% 25.00%
+14:57:33,750 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game39. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:33,750 INFO  [com.magusgeek.brutaltester.GameThread] End of game 39	 65.85% 26.83%
+14:57:34,934 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game42. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:34,934 INFO  [com.magusgeek.brutaltester.GameThread] End of game 42	 64.29% 28.57%
+14:57:36,268 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game43. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:36,268 INFO  [com.magusgeek.brutaltester.GameThread] End of game 43	 62.79% 30.23%
+14:57:36,518 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game44. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:36,518 INFO  [com.magusgeek.brutaltester.GameThread] End of game 44	 61.36% 31.82%
+14:57:37,124 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game45. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:37,125 INFO  [com.magusgeek.brutaltester.GameThread] End of game 45	 62.22% 31.11%
+14:57:37,374 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game46. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:37,374 INFO  [com.magusgeek.brutaltester.GameThread] End of game 46	 63.04% 30.43%
+14:57:38,135 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game47. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:38,135 INFO  [com.magusgeek.brutaltester.GameThread] End of game 47	 63.83% 29.79%
+14:57:39,426 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game49. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:39,426 INFO  [com.magusgeek.brutaltester.GameThread] End of game 49	 62.50% 31.25%
+14:57:39,661 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game48. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:39,661 INFO  [com.magusgeek.brutaltester.GameThread] End of game 48	 61.22% 32.65%
+14:57:39,792 ERROR [com.magusgeek.brutaltester.GameThread] Problem with referee output in game50. Output content:WARNING: sun.reflect.Reflection.getCallerClass is not supported. This will impact performance.
+
+14:57:39,792 INFO  [com.magusgeek.brutaltester.GameThread] End of game 50	 62.00% 32.00%
+14:57:39,792 INFO  [com.magusgeek.brutaltester.Main] *** End of games ***
++----------+----------+----------+
+| Results  | Player 1 | Player 2 |
++----------+----------+----------+
+| Player 1 |          | 62.00%   |
++----------+----------+----------+
+| Player 2 | 32.00%   |          |
++----------+----------+----------+

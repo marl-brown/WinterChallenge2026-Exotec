@@ -89,7 +89,7 @@ Your program does not provide a command in the alloted time or one of the comman
 
 ## Technical Details
 
-The source code of this game will be published to the [WinterChallenge2026-Exotec GitHub repo](https://github.com/CodinGame/WinterChallenge2026-Exotec).
+The source code of this game is at the [WinterChallenge2026-Exotec GitHub repo](https://github.com/aexg/WinterChallenge2026-Exotec).
 
 ### 🐞 Debugging Tips
 
@@ -150,3 +150,8 @@ Instructions are separated by semi-columns (`;`). For example:
 - `15` ≤ `width` ≤ `45`
 - `10` ≤ `height` ≤ `30`
 - `1` ≤ `snakebotCount` ≤ `8`
+
+
+Snakebots cannot reverse direction (referee throws GameException)
+Bots perpetually move in their last facing direction — WAIT does NOT stop movement
+Updated brutaltester command for league level 1

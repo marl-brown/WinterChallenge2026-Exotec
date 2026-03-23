@@ -4,7 +4,8 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "start": "node --require ./dist/polyfill.js ./dist/bot2.js"
+    "start": "node --require ./dist/polyfill.js ./dist/bot2.js",
+    "start:gpt": "node --require ./dist/polyfill.js ./dist/gptBot.js"
   },
   "devDependencies": {
     "typescript": "^5.4.0",
